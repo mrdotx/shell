@@ -3,7 +3,7 @@
 # path:   /home/klassiker/Projects/repos/shell/backup_system.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/shell
-# date:   2026-08-09T03:23:12+0200
+# date:   2026-12-30T07:08:10+0100
 
 # auth can be something like sudo -A, doas -- or nothing,
 # depending on configuration requirements
@@ -70,6 +70,7 @@ backup() {
         [ -d "$mnt" ] \
             && backup_host "m75q" \
             && backup_host "m625q" \
+            && backup_host "m625q-b" \
             && backup_host "t14"
 
         # unmount
