@@ -3,7 +3,7 @@
 # path:   /home/klassiker/Projects/repos/shell/pdf.sh
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/shell
-# date:   2026-07-16T04:54:00+0200
+# date:   2026-12-31T07:13:24+0100
 
 commands() {
     cmds="ghostscript magick"
@@ -117,7 +117,6 @@ convert_image() {
         *)
             width="842"
             quality="text"
-            exit 1
     esac
 
     magick "$@" -verbose -auto-orient -resize "${width}x-1" "image_$quality.pdf"
